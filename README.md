@@ -1,6 +1,5 @@
 ## 👨‍💻 João Henrique
 
-<!--# 
 
 🎓 **Estudante de Informática para Internet na ETEC**
  Atualmente estou cursando o ensino médio técnico em **Informática para Internet**, onde venho desenvolvendo habilidades em lógica de programação, desenvolvimento e tecnologias web. Tenho facilidade em matemática e em extas no geral.
