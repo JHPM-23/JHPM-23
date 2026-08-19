@@ -2,7 +2,7 @@
 
 
 🎓 **Estudante de Informática para Internet na ETEC**:
- Atualmente estou cursando o ensino médio técnico em **Informática para Internet**, onde venho desenvolvendo habilidades em lógica de programação, desenvolvimento e tecnologias web. Tenho facilidade em matemática e em extas no geral.
+ Atualmente estou cursando o ensino médio técnico em **Informática para Internet**, onde venho desenvolvendo habilidades em lógica de programação, desenvolvimento e tecnologias web. Tenho facilidade em matemática e em exatas no geral.
 
 🌎 **Inglês:** possuo um nível de inglês acima da média para minha idade, o que me permite entender **documentações, conteúdos técnicos e aprender novas tecnologias com mais facilidade**.
 
